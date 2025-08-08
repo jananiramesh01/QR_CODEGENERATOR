@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>QR Code Generator</h1>
+    <div id="message"></div>
+    <input type="text" id="qr-input" placeholder="Enter text or URL..." />
+    <button id="generate-btn">Generate QR Code</button>
+    <div id="qr-code"></div>
+    <button id="download-btn" style="display: none;">Download QR Code</button>
+  </div>
+  <body>
+  <!-- Add audio tag here -->
+  <audio id="qr-sound" src="notification.aac" preload="auto"></audio>
+
+  <!-- Your other content like QR generator UI, buttons etc. -->
+
+  <script>
+    function playSound() {
+      document.getElementById("beepSound").play();
+    }
+
+    function generateQRCode() {
+      // Your QR generation code here
+
+      // Play sound after QR is generated
+      playSound();
+    }
+  </script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/qrious/dist/qrious.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

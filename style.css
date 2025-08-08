@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ffb6c1, #b19cd9);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #4a0072;
+}
+
+#message {
+  margin: 10px 0;
+  font-weight: bold;
+  min-height: 24px;
+}
+
+#qr-input {
+  width: 85%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 8px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  background-color: #8e24aa;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #6a1b9a;
+}
+
+#qr-code {
+  margin-top: 20px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .container {
+    padding: 20px;
+  }
+}
